@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python tools
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.tflite
+*.ckpt
+
+# Audio / recordings / datasets
+*.wav
+*.mp3
+*.ogg
+*.webm
+*.opus
+*.flac
+*.m4a
+sip_recordings/
+data/
+datasets/
+dataset/
+audio/
+test_audio/
+
+# Local databases & runtime state (private user data / call history / LAN IPs)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+sip_registrations.json
+
+# Frontend build & dependencies
+node_modules/
+dist/
+dist-ssr/
+
+# Archives & backups
+*.zip
+*.tar.gz
+*.bak
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp

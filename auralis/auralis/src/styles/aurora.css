@@ -1,0 +1,42 @@
+.aurora-wrap {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: radial-gradient(120% 90% at 50% -10%, #06120c 0%, var(--bg-deep) 55%, #010201 100%);
+  pointer-events: none;
+}
+
+.aurora-canvas {
+  position: absolute;
+  inset: -10% -10%;
+  width: 120%;
+  height: 120%;
+  will-change: transform;
+}
+
+.aurora-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(80, 255, 170, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(80, 255, 170, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(60% 50% at 50% 30%, black, transparent 80%);
+  opacity: 0.35;
+}
+
+.aurora-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 80% at 50% 100%, rgba(0, 0, 0, 0.6), transparent 60%),
+    radial-gradient(80% 60% at 50% 0%, transparent 40%, var(--bg-deep) 100%);
+}
+
+.aurora-noise {
+  position: absolute;
+  inset: 0;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
